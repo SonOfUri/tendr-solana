@@ -1,0 +1,121 @@
+.price-reel {
+  background: #000;
+}
+
+.price-reel .film-start button:disabled {
+  opacity: 0.45;
+  cursor: wait;
+}
+
+.price-rate {
+  align-items: center;
+  text-align: center;
+}
+
+.price-rate .film-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.price-rate .film-kicker img {
+  width: 22px;
+  height: 22px;
+}
+
+.price-equation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+  margin-top: 0.6rem;
+}
+
+.price-token,
+.price-fiat {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #111;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 0.85rem 1.1rem;
+  min-width: 220px;
+}
+
+.price-token img,
+.price-fiat img,
+.price-cart img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex: none;
+}
+
+.price-token strong,
+.price-fiat strong,
+.price-cart b {
+  font-size: 1.45rem;
+  font-weight: 640;
+  letter-spacing: -0.04em;
+}
+
+.price-fiat {
+  animation: price-in 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.price-fiat em {
+  font-style: normal;
+  color: #9a9a9a;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+}
+
+.price-eq,
+.price-arrow {
+  color: #9a9a9a;
+  font-size: 1.6rem;
+}
+
+.price-cart {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+  color: #d7d7d7;
+}
+
+.price-cart > span:first-child {
+  color: #9a9a9a;
+  font-size: 0.95rem;
+}
+
+.price-cart b {
+  animation: price-in 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.price-live {
+  margin: 1.6rem 0 0;
+  color: #d7d7d7;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  letter-spacing: -0.03em;
+}
+
+@keyframes price-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .price-equation,
+  .price-cart {
+    flex-direction: column;
+  }
+}

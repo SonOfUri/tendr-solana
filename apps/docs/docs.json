@@ -1,0 +1,90 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Tendr",
+  "theme": "mint",
+  "colors": {
+    "primary": "#4035F5",
+    "light": "#16C7F7",
+    "dark": "#080D1B"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Getting started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Concepts",
+            "pages": [
+              "concepts/idempotency"
+            ]
+          },
+          {
+            "group": "Payment links",
+            "pages": [
+              "payment-links/overview"
+            ]
+          },
+          {
+            "group": "Checkout themes",
+            "pages": [
+              "themes/overview",
+              "themes/safety-rules"
+            ]
+          },
+          {
+            "group": "API reference",
+            "pages": [
+              "api-reference/overview",
+              "api-reference/payment-links",
+              "api-reference/themes",
+              "api-reference/webhooks"
+            ]
+          },
+          {
+            "group": "Gasless payments",
+            "pages": [
+              "gasless/overview",
+              "gasless/gas-policy"
+            ]
+          },
+          {
+            "group": "SDKs",
+            "pages": [
+              "sdks/typescript"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/ecommerce",
+              "integrations/hooks",
+              "integrations/near-intents"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "security/api-keys",
+              "security/webhook-signatures",
+              "security/production-checklist"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/local-setup",
+              "development/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

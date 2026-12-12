@@ -1,0 +1,57 @@
+node_modules
+.turbo
+dist
+.next
+.vercel
+coverage
+playwright-report
+test-results
+*.log
+.env
+.env.local
+.env.*.local
+!.env.example
+.DS_Store
+*.tsbuildinfo
+apps/api/prisma/*.db
+apps/api/prisma/*.db-journal
+.mintlify
+.keyvault/
+# Dev mail driver output (magic links)
+apps/api/.mail/
+
+# Temporary GCP service-account keys (runbook step 3.1 keeps them outside the repo; backstop)
+kms-verify*.json
+
+# Terraform (provider lock files are committed)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# Rust (onchain/ Cargo workspace)
+onchain/target/
+
+# Local agent workspace
+.superpowers/
+
+# Local demo / seed scratch (never commit secrets or session dumps)
+.seed-output.txt
+session.json
+demo-body.json
+
+
+# Mainnet verify script state (throwaway passkey)
+.verify-merchant-account-state.json
+
+# Built by apps/web/scripts/build-embed.mjs (prebuild, e2e)
+apps/web/public/v1/tendr.js
+
+# WooCommerce plugin dev tooling (Composer runs in wp-env)
+apps/woocommerce/vendor/
+
+# WooCommerce plugin release zips (built by apps/woocommerce/scripts/build-zip.mjs; published with
+# the web app, not committed)
+apps/web/public/downloads/woocommerce/*.zip
+.env*
